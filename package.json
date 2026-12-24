@@ -1,0 +1,13 @@
+{
+  "name": "llm-api-assessment-task3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js",
+    "demo:live": "node src/demo.js --live"
+  },
+  "dependencies": { "js-tiktoken": "1.0.21" }
+}
